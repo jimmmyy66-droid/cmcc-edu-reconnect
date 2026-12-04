@@ -1,0 +1,10 @@
+*.exe
+*.pdb
+*.zip
+/dist/
+/work/
+account.dat
+credential.xml
+attempts.txt
+status.txt
+*.tmp
