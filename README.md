@@ -4,9 +4,13 @@
 
 [下载 Windows 预览版](https://github.com/jimmmyy66-droid/cmcc-edu-reconnect/releases/tag/v0.1.0) · [技术说明与验证记录](docs/architecture.md)
 
-![安装图解：连接 CMCC-EDU、解压打开程序、填写账号并启用](docs/quick-start.png)
+## 为什么做这个项目
+
+我做这个工具，是因为校园网经常会自动断开。每次都得重新连 Wi-Fi、打开认证页登录，操作重复，电脑上正在跑的项目也可能因此中断。这个工具在后台检查联网状态，需要重新认证时自动尝试登录，尽量缩短掉线后的恢复时间。
 
 ## 安装和启用
+
+![安装图解：连接 CMCC-EDU、解压打开程序、填写账号并启用](docs/quick-start.png)
 
 程序面向 Windows 10 22H2 和 Windows 11，使用系统自带组件。普通 Windows 用户即可尝试安装，无需 Python、Blender 或第三方运行时。
 
